@@ -1,0 +1,12 @@
+Industrial Signal Replay
+Copyright 2026 JSP-IT Solutions
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It contains Eclipse Paho MQTT Go client (github.com/eclipse/paho.mqtt.golang),
+which is offered under the Eclipse Public License 2.0 or the Eclipse
+Distribution License 1.0. This product uses it under the Eclipse Distribution
+License 1.0.
+
+Binary archives have the licence texts of every included component in
+THIRD-PARTY-NOTICES.txt. docs/licensing.md lists them.
