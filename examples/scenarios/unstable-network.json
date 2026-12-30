@@ -1,0 +1,9 @@
+{
+  "format": "signal-replay-scenario/1",
+  "name": "Unstable network",
+  "seed": 42,
+  "missing": { "probability": 0.03 },
+  "delay": { "probability": 0.1, "min_ms": 200, "max_ms": 8000 },
+  "disconnect": { "probability": 0.01, "min_ms": 10000, "max_ms": 40000 },
+  "while_disconnected": "buffer"
+}
