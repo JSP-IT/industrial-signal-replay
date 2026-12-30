@@ -125,7 +125,7 @@ jobs:
           cp LICENSE NOTICE README.md stage/
           cp -r examples stage/
           rm -f stage/examples/*_test.go
-          GOOS= GOARCH= go run ./scripts/licenses -o stage/THIRD-PARTY-NOTICES.txt
+          env -u GOOS -u GOARCH go run ./scripts/licenses -o stage/THIRD-PARTY-NOTICES.txt
           # Fixed timestamps and ordering make the archives reproducible.
           find stage -exec touch -d "@$(git log -1 --format=%ct)" {} +
           if [ "$GOOS" = "windows" ]; then
