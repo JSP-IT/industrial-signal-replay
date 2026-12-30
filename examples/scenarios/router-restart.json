@@ -1,0 +1,7 @@
+{
+  "format": "signal-replay-scenario/1",
+  "name": "Router restart",
+  "seed": 1,
+  "outages": [{ "at_ms": 120000, "duration_ms": 45000 }],
+  "while_disconnected": "drop"
+}

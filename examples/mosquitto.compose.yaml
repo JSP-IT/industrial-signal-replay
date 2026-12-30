@@ -1,0 +1,12 @@
+# A disposable MQTT broker for trying a replay. It accepts everyone, so it is reachable from this computer only.
+#
+#   docker compose -f examples/mosquitto.compose.yaml up -d
+#   docker compose -f examples/mosquitto.compose.yaml exec broker mosquitto_sub -t 'signal-replay/#' -v
+#   docker compose -f examples/mosquitto.compose.yaml down
+name: signal-replay-example
+services:
+  broker:
+    image: eclipse-mosquitto:2
+    command: mosquitto -c /mosquitto-no-auth.conf
+    ports:
+      - "127.0.0.1:1883:1883"

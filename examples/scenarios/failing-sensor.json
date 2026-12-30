@@ -1,0 +1,6 @@
+{
+  "format": "signal-replay-scenario/1",
+  "name": "Failing temperature sensor",
+  "seed": 7,
+  "missing": { "probability": 0.4, "signals": ["press-1/oil-temperature"] }
+}
