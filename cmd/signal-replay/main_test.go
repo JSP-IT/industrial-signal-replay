@@ -138,7 +138,7 @@ func TestRefusals(t *testing.T) {
 		{"rate", []string{"replay", "-dry-run", "-rate", "NaN", press}},
 		{"seed", []string{"replay", "-dry-run", "-seed", "-1", press}},
 		{"run id", []string{"replay", "-dry-run", "-run-id", "a b", press}},
-		{"no such file", []string{"replay", "-dry-run", "missing.csv"}},
+		{"missing.csv: open", []string{"replay", "-dry-run", "missing.csv"}},
 		{"QoS", []string{"replay", "-mqtt", "mqtt://127.0.0.1", "-qos", "2", press}},
 		{"other computers", []string{"receive", "-listen", "0.0.0.0:0"}},
 		{"other computers", []string{"receive", "-listen", ":0"}},
